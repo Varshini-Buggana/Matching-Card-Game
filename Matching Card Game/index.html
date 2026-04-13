@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" class="hidden"></canvas>
+  <div class="game-container">
+    <header>
+      <h1>Memory Match</h1>
+      <div class="controls">
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+          <option value="easy">Easy (6)</option>
+          <option value="medium">Medium (8)</option>
+          <option value="hard">Hard (12)</option>
+        </select>
+        <button id="trainingBtn"></button>
+        <button id="peekBtn">👁️ Memory Peek</button>
+        <span id="peekLives">Peeks left: 3</span>
+
+        <button id="restart">Restart</button>
+        <span id="timer">00:00</span>
+        <button id="darkModeToggle">🌙</button>
+      </div>
+
+    </header>
+
+    <div class="board" id="gameBoard"></div>
+
+
+    <div class="congrats-overlay hidden" id="congratsPopup">
+    <div class="congrats-box">
+      <h2>🎉 Congratulations! 🎉</h2>
+      <p>You matched all cards!</p>
+      <button onclick="initGame()">Play Again</button>
+    </div>
+< /div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
